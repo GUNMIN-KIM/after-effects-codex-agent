@@ -1,4 +1,4 @@
-# After Effects Codex Agent
+# [애프터이펙트] AE 작업 규칙 스킬 (코덱스용)
 
 After Effects를 실제로 읽고 수정하는 After Effects MCP와 Codex의 판단·검수 규칙을 결합하기 위한 독립 문서 저장소다. 이 저장소는 실행 서버 자체의 소스가 아니며, `src/`, `jsx/`, `tests/`, `package.json`을 복제하지 않는다.
 
